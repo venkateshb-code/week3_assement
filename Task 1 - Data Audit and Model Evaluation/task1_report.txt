@@ -1,0 +1,46 @@
+TASK 1 - DATA AUDIT AND MODEL EVALUATION
+Rows before cleaning: 46
+Rows after cleaning: 38
+Rows removed: 8
+Exact duplicate rows detected before cleaning: 5
+Missing percentage by column:
+ticket_text    4.35
+category       4.35
+Category balance before cleaning (case-normalized):
+category
+Account      16
+Billing      15
+Technical    13
+Missing       2
+
+BEFORE / AFTER SUMMARY
+Before: 46 rows, 4 missing cells, 5 exact duplicate rows.
+After: 38 complete, normalized, unique rows.
+
+BASELINE (always predict Account)
+Accuracy: 0.375 | Macro F1: 0.182
+[[0 0 3]
+ [0 0 2]
+ [0 0 3]]
+
+TF-IDF + LOGISTIC REGRESSION
+Accuracy: 0.625 | Macro F1: 0.611
+Confusion matrix labels=['Billing', 'Technical', 'Account']:
+[[1 1 1]
+ [0 2 0]
+ [0 1 2]]
+
+Three misclassified tickets (or all available, if fewer):
+- 'I need help changing my payment method' | actual=Billing | predicted=Account | reason: overlapping vocabulary or limited training examples.
+- 'PLEASE UPDATE THE BILLING ADDRESS SHOWN ON MY RECEIPT' | actual=Billing | predicted=Technical | reason: overlapping vocabulary or limited training examples.
+- 'How can I enable two factor authentication' | actual=Account | predicted=Technical | reason: overlapping vocabulary or limited training examples.
+
+KMEANS CLUSTER MIX (row percentages; labels were not used to fit KMeans):
+category  Account  Billing  Technical
+Cluster                              
+0            0.29     0.25       0.46
+1            0.00     0.83       0.17
+2            0.88     0.12       0.00
+Interpretation: clusters often group tickets by repeated words and topic vocabulary.
+They may broadly align with Billing, Technical, and Account, but cluster IDs have no inherent meaning.
+Mixed rows show that unsupervised clusters do not necessarily reproduce the business labels.

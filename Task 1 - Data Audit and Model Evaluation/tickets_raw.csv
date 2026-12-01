@@ -1,0 +1,47 @@
+ticket_text,category
+I WAS CHARGED TWICE FOR MY MONTHLY SUBSCRIPTION,BILLING
+please explain the extra fee on my latest invoice,Billing
+My payment went through but the invoice still says unpaid,Billing
+I need a refund for the duplicate payment,Billing
+The amount on my bill is higher than the agreed plan,Billing
+When will my refund appear in my bank account,BILLING
+I cannot understand the tax amount on this invoice,Billing
+PLEASE UPDATE THE BILLING ADDRESS SHOWN ON MY RECEIPT,Billing
+my card was declined but money was deducted,Billing
+I want a copy of last month's invoice,Billing
+The subscription renewal fee is incorrect,BILLING
+I need help changing my payment method,Billing
+The app crashes whenever I open the dashboard,Technical
+The website shows a server error after login,Technical
+FILE UPLOAD GETS STUCK AT NINETY PERCENT,Technical
+the page loads very slowly on my computer,TECHNICAL
+I receive an error when exporting a report,Technical
+The mobile application closes unexpectedly,Technical
+Notifications are not appearing on my device,Technical
+The integration API returns a timeout error,Technical
+My screen is blank after the latest update,TECHNICAL
+SEARCH IS NOT RETURNING ANY RESULTS,Technical
+the software freezes when i save changes,Technical
+I cannot connect the application to the database,Technical
+I forgot my password and cannot sign in,Account
+Please unlock my account after too many attempts,ACCOUNT
+I need to change the email linked to my profile,Account
+How can I enable two factor authentication,Account
+MY ACCOUNT VERIFICATION LINK HAS EXPIRED,Account
+please deactivate my old user profile,Account
+I cannot access my account from a new phone,ACCOUNT
+I want to update my profile name and phone number,Account
+My user role does not allow me to view settings,Account
+I need to reset the security questions on my account,Account
+The account invitation says it is already used,Account
+PLEASE HELP ME RECOVER ACCESS TO MY PROFILE,ACCOUNT
+where can i see the users connected to my account,Account
+I want to change the language in my account settings,Account
+My payment went through but the invoice still says unpaid,Billing
+PLEASE UPDATE THE BILLING ADDRESS SHOWN ON MY RECEIPT,Billing
+FILE UPLOAD GETS STUCK AT NINETY PERCENT,Technical
+Please unlock my account after too many attempts,ACCOUNT
+I need to reset the security questions on my account,Account
+,Billing
+Please help with an issue,
+,

@@ -1,0 +1,20 @@
+TASK 3 - RESULTS AND INTERPRETATION
+
+1. Token count
+Run task3_tokens_cost_temperature.py to print word count, token count and words/token for all four texts. Tokenization depends on the selected model's encoding; words/token is words divided by tokens.
+
+2. Monthly cost
+Daily volume = 300 chats.
+Monthly chats (30 days) = 300 x 30 = 9,000.
+Input tokens = 9,000 x 1,200 = 10,800,000 tokens.
+Output tokens = 9,000 x 300 = 2,700,000 tokens.
+Monthly cost (USD) = 10.8 x input price per 1M tokens + 2.7 x output price per 1M tokens.
+The assessment says to use prices supplied by the trainer, but those prices are not present in the PDF. Set INPUT_PRICE_PER_1M and OUTPUT_PRICE_PER_1M to the trainer's values before reporting a final dollar amount.
+
+3. Temperature
+The script sends the same prompt five times at temperature 0 and five times at temperature 1.0. Temperature 0 should usually be more consistent; 1.0 usually produces more varied wording and ideas. Record actual returned outputs; do not claim the script's API tests ran unless an API key was configured.
+
+4. Hallucination
+The script asks about a deliberately fictional law once with a direct-answer instruction and once with an instruction to say “I don't know” when unsure. Compare whether the model invents a date or acknowledges uncertainty. This is an experiment, not a guarantee: even a cautious prompt cannot fully eliminate hallucinations.
+
+Important: The PDF refers to trainer-provided model prices but does not state them. No price has been invented in this submission.
